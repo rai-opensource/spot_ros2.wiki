@@ -1,0 +1,1 @@
+Info about the images published from Spot
