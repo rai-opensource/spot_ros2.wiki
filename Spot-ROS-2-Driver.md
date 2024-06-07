@@ -1,4 +1,3 @@
-# Spot ROS 2 Driver
 The Spot ROS 2 driver contains the topics, services, and actions necessary for controlling and getting data from the robot.
 
 ## Launching the Driver and Launch Arguments
