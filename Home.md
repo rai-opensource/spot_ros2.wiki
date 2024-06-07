@@ -1,7 +1,7 @@
 Welcome to the `spot_ros2` wiki! This page is currently a work in progress :)
 
 <p align="center">
-<img src="https://github.com/bdaiinstitute/spot_ros2/assets/157421702/5f733fbd-5bbc-417e-aa0b-246e6b43c502" alt="Spot" width="350"/>
+<img src="https://github.com/bdaiinstitute/spot_ros2/assets/157421702/950c1fd6-83e1-429c-b46a-e4a7e58d5748" alt="Spot" width="500"/>
 </p>
 
 
