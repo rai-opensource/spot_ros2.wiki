@@ -1,3 +1,5 @@
+⚠️WORK IN PROGRESS⚠️
+
 ## Actions
 
 ### /execute_dance
@@ -19,22 +21,31 @@ Trigger service to unstow the arm to the "ready" position
 ### /claim
 Trigger service to claim the robot to claim the robot (for example, will take control from the tablet)
 ### /clear_behavior_fault
+Clear a behavior fault on the robot. The request requires the ID of the behavior fault which can be determined via the `/status/behavior_faults` topic.
 ### /close_gripper
 Trigger service to close the claw gripper
 ### /delete_logpoint
-SPOT CAM
+SPOT CAM: delete a logpoint
 ### /delete_sound
+SPOT CAM: delete a sound
 ### /dock
 Dock the robot. The service requires the dock_id which is a number printed on the fiducial at the dock.
 ### /estop/gentle
+E-stop the robot gently -- attempting to sit down first before powering the motors off
 ### /estop/hard
+E-stop the robot by immediately cutting all power
 ### /estop/release
+Release the E-stop so that the robot can be operated again
 ### /get_choreography_status
+CHOREOGRAPHY: determine if your robot is licensed for choreography
 ### /get_gripper_camera_parameters
+Get various parameters of the camera in the gripper (resolution, image size, brightness, etc).
 ### /get_inverse_kinematic_solutions
+Query the robot for inverse kinematics solutions. Example on how this service works [here](https://github.com/bdaiinstitute/spot_ros2/blob/main/spot_examples/spot_examples/send_inverse_kinematics_requests.py) with documentation [here](https://github.com/bdaiinstitute/spot_ros2/blob/main/spot_examples/docs/send_inverse_kinematics_requests.md).
 ### /get_led_brightness
+SPOT CAM: get the current brightness of the LED
 ### /get_logpoint_status
-SPOT CAM
+SPOT CAM: get the status of a logpoint
 ### /get_ptz_position
 ### /get_volume
 ### /graph_nav_clear_graph
@@ -72,6 +83,7 @@ Trigger service to roll the robot over so that the battery can be removed from u
 ### /self_right
 Trigger service to self right the robot
 ### /set_gripper_camera_parameters
+Set various parameters of the camera in the gripper (resolution, image size, brightness, etc).
 ### /set_led_brightness
 SPOT CAM: set brightness of Spot Cam's LEDs
 ### /set_ptz_position
