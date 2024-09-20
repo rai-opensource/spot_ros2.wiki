@@ -92,24 +92,30 @@ Trigger service to undock the robot
 ### /arm_joint_commands
 ### /body_pose
 ### /cmd_vel
-### /joint_states
 ### /manipulation_state
 ### /odometry
 ### /odometry/twist
-### /parameter_events
-### /robot_description
-### /rosout
 ### /status/battery_states
+Reports the status of the battery, including current charge.
 ### /status/behavior_faults
+Reports on a list of faults that the robot is currently experiencing. (Ideally this list is empty).
 ### /status/end_effector_force
+Reports on the estimated force at the end effector
 ### /status/estop
+Reports on the estops that are currently active on the robot.
 ### /status/feedback
+Reports on whether the robot is sitting, standing, or moving.
 ### /status/feet
+Reports on the location of each foot with respect to the body frame, as well as if each foot is in contact with the floor.
 ### /status/leases
+Reports on the status of each lease on the robot, including who owns them.
 ### /status/metrics
+Reports on how long the robot has been on and how far it has traveled since then.
 ### /status/mobility_params
+Reports on current mobility parameters for the robot -- including if it is in stair mode, and what kind of gait is set.
 ### /status/power_states
+Indicates what kind of power state the motors are in (powered, powering on/off, etc)
 ### /status/system_faults
+Reports on if there are any active system faults on the robot
 ### /status/wifi
-### /tf
-### /tf_static
+Reports on the wifi connection of the robot
