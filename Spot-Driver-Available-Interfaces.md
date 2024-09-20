@@ -6,6 +6,8 @@
 ### /robot_command
 ### /trajectory
 
+---
+
 ## Services
 
 ### /arm_carry
@@ -86,6 +88,8 @@ CHOREOGRAPHY: Trigger service to stop execution of a dance
 Trigger service to undock the robot
 ### /upload_animation
 ### /upload_sequence
+
+---
 
 ## Topics
 
