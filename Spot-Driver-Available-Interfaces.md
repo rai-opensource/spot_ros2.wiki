@@ -17,10 +17,12 @@ Trigger service to stow the arm
 ### /arm_unstow
 Trigger service to unstow the arm to the "ready" position
 ### /claim
+Trigger service to claim the robot to claim the robot (for example, will take control from the tablet)
 ### /clear_behavior_fault
 ### /close_gripper
 Trigger service to close the claw gripper
 ### /delete_logpoint
+SPOT CAM
 ### /delete_sound
 ### /dock
 Dock the robot. The service requires the dock_id which is a number printed on the fiducial at the dock.
@@ -32,6 +34,7 @@ Dock the robot. The service requires the dock_id which is a number printed on th
 ### /get_inverse_kinematic_solutions
 ### /get_led_brightness
 ### /get_logpoint_status
+SPOT CAM
 ### /get_ptz_position
 ### /get_volume
 ### /graph_nav_clear_graph
@@ -44,7 +47,9 @@ Dock the robot. The service requires the dock_id which is a number printed on th
 ### /list_cameras
 ### /list_graph
 ### /list_logpoints
+SPOT_CAM
 ### /list_ptz
+SPOT CAM
 ### /list_sounds
 ### /list_world_objects
 ### /load_sound
@@ -60,13 +65,19 @@ Trigger service to power the motors on
 ### /recorded_state_to_animation
 ### /release
 ### /retrieve_logpoint
+SPOT CAM
 ### /robot_command
 ### /rollover
+Trigger service to roll the robot over so that the battery can be removed from underneath it
 ### /self_right
+Trigger service to self right the robot
 ### /set_gripper_camera_parameters
 ### /set_led_brightness
+SPOT CAM: set brightness of Spot Cam's LEDs
 ### /set_ptz_position
+SPOT CAM: set Spot Cam to point at a certain pan-tilt-zoom
 ### /set_volume
+SPOT CAM: set the volume of Spot Cam
 ### /sit
 Trigger service to make the robot sit down
 ### /spot_check
@@ -76,18 +87,25 @@ Set a boolean to indicate if the robot should be in stair mode
 ### /stand
 Trigger service to make the robot stand up
 ### /start_recording_state
+CHOREOGRAPHY: Start recording the state of the robot to later play back as choreography
 ### /stop
 Trigger service to make the robot stop executing a command
 ### /stop_dance
 CHOREOGRAPHY: Trigger service to stop execution of a dance
 ### /stop_recording_state
+CHOREOGRAPHY: Stop recording the state of the robot to later play back as choreography
 ### /store_logpoint
+SPOT CAM
 ### /tag_logpoint
+SPOT CAM
 ### /take_lease
+Trigger service to take the lease of the robot
 ### /undock
 Trigger service to undock the robot
 ### /upload_animation
+CHOREOGRAPHY
 ### /upload_sequence
+CHOREOGRAPHY
 
 ---
 
