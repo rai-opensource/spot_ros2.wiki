@@ -5,4 +5,4 @@ Welcome to the `spot_ros2` wiki! This page is currently a work in progress :)
 </p>
 
 
-[Launching the Spot ROS 2 Driver](https://github.com/bdaiinstitute/spot_ros2/wiki/Spot-ROS-2-Driver): Information about how to run the driver and the different parameters you can set. 
+[Launching the Spot ROS 2 Driver](Launching-the-Spot-ROS-2-Driver): Information about how to run the driver and the different parameters you can set. 
