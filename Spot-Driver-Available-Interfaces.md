@@ -9,14 +9,19 @@
 ## Services
 
 ### /arm_carry
+Trigger service to move the arm to the "carry" position
 ### /arm_stow
+Trigger service to stow the arm
 ### /arm_unstow
+Trigger service to unstow the arm to the "ready" position
 ### /claim
 ### /clear_behavior_fault
 ### /close_gripper
+Trigger service to close the claw gripper
 ### /delete_logpoint
 ### /delete_sound
 ### /dock
+Dock the robot. The service requires the dock_id which is a number printed on the fiducial at the dock.
 ### /estop/gentle
 ### /estop/hard
 ### /estop/release
@@ -47,7 +52,9 @@
 ### /override_grasp_or_carry
 ### /play_sound
 ### /power_off
+Trigger service to power the motors off
 ### /power_on
+Trigger service to power the motors on
 ### /recorded_state_to_animation
 ### /release
 ### /retrieve_logpoint
@@ -59,17 +66,24 @@
 ### /set_ptz_position
 ### /set_volume
 ### /sit
+Trigger service to make the robot sit down
 ### /spot_check
+Trigger to run the [spot check service](https://dev.bostondynamics.com/protos/bosdyn/api/proto_reference#spotcheckservice)
 ### /stair_mode
+Set a boolean to indicate if the robot should be in stair mode
 ### /stand
+Trigger service to make the robot stand up
 ### /start_recording_state
 ### /stop
+Trigger service to make the robot stop executing a command
 ### /stop_dance
+CHOREOGRAPHY: Trigger service to stop execution of a dance
 ### /stop_recording_state
 ### /store_logpoint
 ### /tag_logpoint
 ### /take_lease
 ### /undock
+Trigger service to undock the robot
 ### /upload_animation
 ### /upload_sequence
 
