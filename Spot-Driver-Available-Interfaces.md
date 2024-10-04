@@ -47,34 +47,55 @@ SPOT CAM: get the current brightness of the LED
 ### /get_logpoint_status
 SPOT CAM: get the status of a logpoint
 ### /get_ptz_position
+SPOT CAM get the current position of the PTZ camera
 ### /get_volume
+SPOT CAM get the current volume used for playing sounds 
 ### /graph_nav_clear_graph
+Clear graph nav graph
 ### /graph_nav_get_localization_pose
+Get the pose according to graph nav localization
 ### /graph_nav_set_localization
+Set the graph nav localization method (fiducial or waypoint)
 ### /graph_nav_upload_graph
+Upload a graph nav graph
 ### /initialize_lens
+SPOT CAM
 ### /list_all_dances
+CHOREOGRAPHY
 ### /list_all_moves
+CHOREOGRAPHY
 ### /list_cameras
+SPOTCAM
 ### /list_graph
+List graph nav waypoint IDs
 ### /list_logpoints
 SPOT_CAM
 ### /list_ptz
 SPOT CAM
 ### /list_sounds
+SPOTCAM list the loaded sounds
 ### /list_world_objects
+Lists the current world objects that Spot is keeping track of
 ### /load_sound
+SPOTCAM load a sound that can later be played 
 ### /locomotion_mode
+Set the gait of the robot to one of the following [Locomotion Modes](https://dev.bostondynamics.com/protos/bosdyn/api/proto_reference.html#locomotionhint)
 ### /max_velocity
+Modifies the mobility parameters to limit the maximum velocity that the robot can move during motion commands (this affects trajectory commands)
 ### /open_gripper
+Trigger to open the gripper
 ### /override_grasp_or_carry
+Service to force Spot to override the grasp or carry state of the gripper/arm
 ### /play_sound
+SPOTCAM
 ### /power_off
 Trigger service to power the motors off
 ### /power_on
 Trigger service to power the motors on
 ### /recorded_state_to_animation
+CHOREOGRAPHY
 ### /release
+Trigger to return the lease on the body
 ### /retrieve_logpoint
 SPOT CAM
 ### /robot_command
