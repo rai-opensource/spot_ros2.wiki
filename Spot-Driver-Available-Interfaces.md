@@ -146,6 +146,7 @@ Reports on the wifi connection of the robot
 
 <details> 
 <summary><h1>Choreography Interfaces</h1></summary>
+
 ## Actions
 ### /execute_dance
 ---
