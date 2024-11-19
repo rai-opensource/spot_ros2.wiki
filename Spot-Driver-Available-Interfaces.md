@@ -18,8 +18,7 @@ convert(proto_robot_command, ros_robot_command)
 
 If a robot command action is sent while another robot command action is executing, the currently executing command will be cancelled, and the latest requested command will begin to execute. 
 
-The BD SDK internally cannot handle long trajectories. The action server implemented in this driver will handle trajectory batching so that very long trajectories can be executed on robot. See the [batch_trajectory](https://github.com/bdaiinstitute/spot_ros2/blob/main/spot_examples/spot_examples/batch_trajectory.py) example for a reference. 
-
+The Spot SDK internally cannot handle long trajectories. The action server implemented in this driver will handle trajectory batching so that very long trajectories can be executed on robot. See the [batch_trajectory](https://github.com/bdaiinstitute/spot_ros2/blob/main/spot_examples/spot_examples/batch_trajectory.py) example for a trajectory that could not be executed by the base spot-sdk but can be executed through the robot command action client. 
 
 
 ### /manipulation
