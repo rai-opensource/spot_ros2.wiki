@@ -1,3 +1,5 @@
+This page is meant to serve as an overview of what actions, services, and topics are exposed through the spot_driver. 
+
 # General Interfaces
 
 ## Actions
