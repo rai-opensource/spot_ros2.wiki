@@ -1,5 +1,3 @@
-⚠️WORK IN PROGRESS⚠️
-
 # General Interfaces
 
 ## Actions
